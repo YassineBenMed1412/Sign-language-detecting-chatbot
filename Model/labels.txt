@@ -25,7 +25,6 @@
 24 Y
 25 Z
 26 Hello
-27 Mariem
 28 OK
 29 2
 30 1
